@@ -1,0 +1,98 @@
+Generating report for minidump
+
+Application version 5.6.1.0
+ ... built from changelist 44394996
+
+OS version Linux 6.8.0-149-generic (network name: GameDev)
+Running 16 x86_64 processors (24 logical cores)
+Exception was "Ensure condition failed: false  [File:./Runtime/Slate/Private/Widgets/Layout/SConstraintCanvas.cpp] [Line: 95] "
+
+<SOURCE START>
+<SOURCE END>
+
+<CALLSTACK START>
+libUnrealEditor-Slate.so!SConstraintCanvas::FSlot::SetZOrder(float)::$_0::operator()() const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/Slate/Private/Widgets/Layout/SConstraintCanvas.cpp:95]
+libUnrealEditor-UMG.so!UCanvasPanelSlot::execSetZOrder(UObject*, FFrame&, void*) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/CanvasPanelSlot.cpp:286]
+libUnrealEditor-CoreUObject.so!UFunction::Invoke(UObject*, FFrame&, void*) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/CoreUObject/Private/UObject/Class.cpp:7460]
+libUnrealEditor-CoreUObject.so!UObject::CallFunction(FFrame&, void*, UFunction*) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/CoreUObject/Private/UObject/ScriptCore.cpp:1175]
+libUnrealEditor-CoreUObject.so!UObject::execFinalFunction(UObject*, FFrame&, void*) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/CoreUObject/Private/UObject/ScriptCore.cpp:3278]
+libUnrealEditor-CoreUObject.so!UObject::ProcessContextOpcode(FFrame&, void*, bool) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/CoreUObject/Private/UObject/ScriptCore.cpp:509]
+libUnrealEditor-CoreUObject.so!ProcessLocalScriptFunction(UObject*, FFrame&, void*) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/CoreUObject/Private/UObject/ScriptCore.cpp:509]
+libUnrealEditor-CoreUObject.so!void ProcessScriptFunction<void (*)(UObject*, FFrame&, void*)>(UObject*, UFunction*, FFrame&, void*, void (*)(UObject*, FFrame&, void*)) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/CoreUObject/Private/UObject/ScriptCore.cpp:1067]
+libUnrealEditor-CoreUObject.so!ProcessLocalFunction(UObject*, UFunction*, FFrame&, void*)::$_0::operator()() const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/CoreUObject/Private/UObject/ScriptCore.cpp:1320]
+libUnrealEditor-CoreUObject.so!ProcessLocalFunction(UObject*, UFunction*, FFrame&, void*) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/CoreUObject/Private/UObject/ScriptCore.cpp:1337]
+libUnrealEditor-CoreUObject.so!UObject::execLocalFinalFunction(UObject*, FFrame&, void*) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/CoreUObject/Private/UObject/ScriptCore.cpp:3292]
+libUnrealEditor-CoreUObject.so!ProcessLocalScriptFunction(UObject*, FFrame&, void*) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/CoreUObject/Private/UObject/ScriptCore.cpp:509]
+libUnrealEditor-CoreUObject.so!UObject::ProcessInternal(UObject*, FFrame&, void*) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/CoreUObject/Private/UObject/ScriptCore.cpp:1364]
+libUnrealEditor-CoreUObject.so!UFunction::Invoke(UObject*, FFrame&, void*) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/CoreUObject/Private/UObject/Class.cpp:7460]
+libUnrealEditor-CoreUObject.so!UObject::ProcessEvent(UFunction*, void*) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/CoreUObject/Private/UObject/ScriptCore.cpp:2209]
+libUnrealEditor-UMG.so!UUserWidget::NativePreConstruct() [/mnt/horde/++UE5/Sync/Engine/Source/../Intermediate/Build/Linux/UnrealEditor/Inc/UMG/UHT/UserWidget.gen.cpp:4312]
+libUnrealEditor-UMG.so!UUserWidget::OnWidgetRebuilt() [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/UserWidget.cpp:1160]
+libUnrealEditor-UMG.so!UWidget::TakeWidget_Private(TFunctionRef<TSharedPtr<SObjectWidget, (ESPMode)1> (UUserWidget*, TSharedRef<SWidget, (ESPMode)1>)>) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/Widget.cpp:1060]
+libUnrealEditor-UMG.so!UWidget::TakeWidget() [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/Widget.cpp:973]
+libUnrealEditor-UMG.so!UCanvasPanelSlot::BuildSlot(TSharedRef<SConstraintCanvas, (ESPMode)1>) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/CanvasPanelSlot.cpp:36]
+libUnrealEditor-UMG.so!UCanvasPanel::RebuildWidget() [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/CanvasPanel.cpp:64]
+libUnrealEditor-UMG.so!UWidget::TakeWidget_Private(TFunctionRef<TSharedPtr<SObjectWidget, (ESPMode)1> (UUserWidget*, TSharedRef<SWidget, (ESPMode)1>)>) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/Widget.cpp:991]
+libUnrealEditor-UMG.so!UWidget::TakeWidget() [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/Widget.cpp:973]
+libUnrealEditor-UMG.so!UCanvasPanelSlot::BuildSlot(TSharedRef<SConstraintCanvas, (ESPMode)1>) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/CanvasPanelSlot.cpp:36]
+libUnrealEditor-UMG.so!UCanvasPanel::RebuildWidget() [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/CanvasPanel.cpp:64]
+libUnrealEditor-UMG.so!UWidget::TakeWidget_Private(TFunctionRef<TSharedPtr<SObjectWidget, (ESPMode)1> (UUserWidget*, TSharedRef<SWidget, (ESPMode)1>)>) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/Widget.cpp:991]
+libUnrealEditor-UMG.so!UWidget::TakeWidget() [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/Widget.cpp:973]
+libUnrealEditor-UMG.so!UBorderSlot::BuildSlot(TSharedRef<SBorder, (ESPMode)1>) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/BorderSlot.cpp:42]
+libUnrealEditor-UMG.so!UBorder::RebuildWidget() [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/Border.cpp:56]
+libUnrealEditor-UMG.so!UWidget::TakeWidget_Private(TFunctionRef<TSharedPtr<SObjectWidget, (ESPMode)1> (UUserWidget*, TSharedRef<SWidget, (ESPMode)1>)>) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/Widget.cpp:991]
+libUnrealEditor-UMG.so!UWidget::TakeWidget() [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/Widget.cpp:973]
+libUnrealEditor-UMG.so!UBorderSlot::BuildSlot(TSharedRef<SBorder, (ESPMode)1>) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/BorderSlot.cpp:42]
+libUnrealEditor-UMG.so!UBorder::RebuildWidget() [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/Border.cpp:56]
+libUnrealEditor-UMG.so!UWidget::TakeWidget_Private(TFunctionRef<TSharedPtr<SObjectWidget, (ESPMode)1> (UUserWidget*, TSharedRef<SWidget, (ESPMode)1>)>) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/Widget.cpp:991]
+libUnrealEditor-UMG.so!UWidget::TakeWidget() [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/Widget.cpp:973]
+libUnrealEditor-UMG.so!USizeBoxSlot::BuildSlot(TSharedRef<SBox, (ESPMode)1>) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/SizeBoxSlot.cpp:37]
+libUnrealEditor-UMG.so!USizeBox::RebuildWidget() [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/SizeBox.cpp:40]
+libUnrealEditor-UMG.so!UWidget::TakeWidget_Private(TFunctionRef<TSharedPtr<SObjectWidget, (ESPMode)1> (UUserWidget*, TSharedRef<SWidget, (ESPMode)1>)>) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/Widget.cpp:991]
+libUnrealEditor-UMG.so!UWidget::TakeWidget() [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/Widget.cpp:973]
+libUnrealEditor-UMG.so!UUserWidget::RebuildWidget() [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/UserWidget.cpp:1143]
+libUnrealEditor-UMG.so!UWidget::TakeWidget_Private(TFunctionRef<TSharedPtr<SObjectWidget, (ESPMode)1> (UUserWidget*, TSharedRef<SWidget, (ESPMode)1>)>) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/Widget.cpp:991]
+libUnrealEditor-UMG.so!UWidget::TakeWidget() [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/Widget.cpp:973]
+libUnrealEditor-UMG.so!UCanvasPanelSlot::BuildSlot(TSharedRef<SConstraintCanvas, (ESPMode)1>) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/CanvasPanelSlot.cpp:36]
+libUnrealEditor-UMG.so!UCanvasPanel::RebuildWidget() [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/CanvasPanel.cpp:64]
+libUnrealEditor-UMG.so!UWidget::TakeWidget_Private(TFunctionRef<TSharedPtr<SObjectWidget, (ESPMode)1> (UUserWidget*, TSharedRef<SWidget, (ESPMode)1>)>) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/Widget.cpp:991]
+libUnrealEditor-UMG.so!UWidget::TakeWidget() [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/Widget.cpp:973]
+libUnrealEditor-UMG.so!UUserWidget::RebuildWidget() [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/UserWidget.cpp:1143]
+libUnrealEditor-UMG.so!UWidget::TakeWidget_Private(TFunctionRef<TSharedPtr<SObjectWidget, (ESPMode)1> (UUserWidget*, TSharedRef<SWidget, (ESPMode)1>)>) [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/Widget.cpp:991]
+libUnrealEditor-UMG.so!UWidget::TakeWidget() [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/UMG/Private/Components/Widget.cpp:978]
+libUnrealEditor-UMGEditor.so!SDesignerView::UpdatePreviewWidget(bool) [/mnt/horde/++UE5/Sync/Engine/Source/./Editor/UMGEditor/Private/Designer/SDesignerView.cpp:2304]
+libUnrealEditor-UMGEditor.so!SDesignerView::Tick(FGeometry const&, double, float) [/mnt/horde/++UE5/Sync/Engine/Source/./Editor/UMGEditor/Private/Designer/SDesignerView.cpp:2394]
+libUnrealEditor-UMGEditor.so!TToolCompatibleMixin<SDesignerView>::Tick(FGeometry const&, double, float) [/mnt/horde/++UE5/Sync/Engine/Source/Editor/UnrealEd/Public/Tools/ToolCompatible.inl:10]
+libUnrealEditor-SlateCore.so!SWidget::Paint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/SlateCore/Private/Widgets/SWidget.cpp:1445]
+libUnrealEditor-SlateCore.so!SCompoundWidget::OnPaint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/SlateCore/Private/Widgets/SCompoundWidget.cpp:46]
+libUnrealEditor-Slate.so!SBorder::OnPaint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/Slate/Private/Widgets/Layout/SBorder.cpp:131]
+libUnrealEditor-SlateCore.so!SWidget::Paint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/SlateCore/Private/Widgets/SWidget.cpp:1579]
+libUnrealEditor-SlateCore.so!SOverlay::OnPaint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/SlateCore/Private/Widgets/SOverlay.cpp:210]
+libUnrealEditor-SlateCore.so!SWidget::Paint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/SlateCore/Private/Widgets/SWidget.cpp:1579]
+libUnrealEditor-SlateCore.so!SPanel::OnPaint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/SlateCore/Private/Widgets/SPanel.cpp:33]
+libUnrealEditor-SlateCore.so!SWidget::Paint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/SlateCore/Private/Widgets/SWidget.cpp:1579]
+libUnrealEditor-SlateCore.so!SCompoundWidget::OnPaint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/SlateCore/Private/Widgets/SCompoundWidget.cpp:46]
+libUnrealEditor-SlateCore.so!SWidget::Paint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/SlateCore/Private/Widgets/SWidget.cpp:1579]
+libUnrealEditor-SlateCore.so!SPanel::PaintArrangedChildren(FPaintArgs const&, FArrangedChildren const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/SlateCore/Private/Widgets/SPanel.cpp:33]
+libUnrealEditor-Slate.so!SSplitter::OnPaint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/Slate/Private/Widgets/Layout/SSplitter.cpp:270]
+libUnrealEditor-SlateCore.so!SWidget::Paint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/SlateCore/Private/Widgets/SWidget.cpp:1579]
+libUnrealEditor-SlateCore.so!SCompoundWidget::OnPaint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/SlateCore/Private/Widgets/SCompoundWidget.cpp:46]
+libUnrealEditor-SlateCore.so!SWidget::Paint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/SlateCore/Private/Widgets/SWidget.cpp:1579]
+libUnrealEditor-SlateCore.so!SPanel::PaintArrangedChildren(FPaintArgs const&, FArrangedChildren const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/SlateCore/Private/Widgets/SPanel.cpp:33]
+libUnrealEditor-Slate.so!SSplitter::OnPaint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/Slate/Private/Widgets/Layout/SSplitter.cpp:270]
+libUnrealEditor-SlateCore.so!SWidget::Paint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/SlateCore/Private/Widgets/SWidget.cpp:1579]
+libUnrealEditor-SlateCore.so!SCompoundWidget::OnPaint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/SlateCore/Private/Widgets/SCompoundWidget.cpp:46]
+libUnrealEditor-SlateCore.so!SWidget::Paint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/SlateCore/Private/Widgets/SWidget.cpp:1579]
+libUnrealEditor-SlateCore.so!SPanel::PaintArrangedChildren(FPaintArgs const&, FArrangedChildren const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/SlateCore/Private/Widgets/SPanel.cpp:33]
+libUnrealEditor-Slate.so!SSplitter::OnPaint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/Slate/Private/Widgets/Layout/SSplitter.cpp:270]
+libUnrealEditor-SlateCore.so!SWidget::Paint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/SlateCore/Private/Widgets/SWidget.cpp:1579]
+libUnrealEditor-SlateCore.so!SOverlay::OnPaint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/SlateCore/Private/Widgets/SOverlay.cpp:210]
+libUnrealEditor-SlateCore.so!SWidget::Paint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/SlateCore/Private/Widgets/SWidget.cpp:1579]
+libUnrealEditor-SlateCore.so!SPanel::OnPaint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/SlateCore/Private/Widgets/SPanel.cpp:33]
+libUnrealEditor-SlateCore.so!SWidget::Paint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWindowElementList&, int, FWidgetStyle const&, bool) const [/mnt/horde/++UE5/Sync/Engine/Source/./Runtime/SlateCore/Private/Widgets/SWidget.cpp:1579]
+libUnrealEditor-SlateCore.so!SOverlay::OnPaint(FPaintArgs const&, FGeometry const&, FSlateRect const&, FSlateWi
+<CALLSTACK END>
+
+0 loaded modules
+
+Report end!
